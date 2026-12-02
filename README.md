@@ -9,9 +9,9 @@ You remain responsible for your shop and for your obligations towards your custo
 Coins and networks on the payment page: USDT and USDC on Ethereum, BNB Smart Chain, Arbitrum, Polygon and Solana; USDC on Base; ETH on Ethereum, Base and Arbitrum; SOL on Solana; Bitcoin. The customer pays from a connected wallet, or by address and QR code from any wallet or exchange, and can change coin and network before paying.
 
 ## Setup
-1. Open a free account on https://blokbay.com, add your wallet, then open "Payments from your site".
-2. Install and activate the plugin (Extensions > My extensions, or `bin/console plugin:install --activate BlokbayPayment`).
-3. In the plugin settings paste the secret API key (sk_live_...), the webhook signing secret (whsec_...) and, optionally, the account (pk_live_...).
+1. Install and activate the plugin (Extensions > My extensions, or `bin/console plugin:install --activate BlokbayPayment`).
+2. Plugin settings > **Connect with Blokbay**: sign in to Blokbay (or create your account), confirm your wallet and come back; keys and webhook are set up for you (or start with just a wallet address and an email). Then go to step 5.
+3. To set the keys by hand instead (Advanced settings), open "Payments from your site" in the Blokbay dashboard and paste the secret API key (sk_live_...), the webhook signing secret (whsec_...) and, optionally, the account (pk_live_...).
 4. In the Blokbay dashboard set the webhook URL to `https://YOUR-SHOP/api/_action/blokbay/webhook` and send the test event (the shop answers "pong").
 5. Add the payment method "Crypto (USDT, USDC, ETH, BTC, SOL)" to your sales channel (Sales Channels > Payment methods). In shops that installed an earlier version it keeps its name, "Crypto (BTC, USDC, USDT, ETH)" or the one you gave it.
 

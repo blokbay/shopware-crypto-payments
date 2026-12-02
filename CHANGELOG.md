@@ -1,3 +1,6 @@
+# 1.3.0
+- "Connect with Blokbay" in one click in the plugin configuration (sign in, confirm the wallet, keys and webhook set up for you), wallet-only start with an email, status panel (keys, wallet, payment notifications, last payment), only the coins the account can receive at checkout, help for who has no wallet. Saved keys keep working.
+
 # 1.2.0
 - Updated texts: USDT, USDC, ETH, BTC and SOL, all the networks of the payment page, payment from a connected wallet or by address and QR code from any wallet or exchange. New name and description of the payment method for new installations only: a payment method already created is not changed. No change to how the plugin works.
 

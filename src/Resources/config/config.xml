@@ -2,9 +2,18 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
     <card>
-        <title>Blokbay</title>
-        <title lang="de-DE">Blokbay</title>
-        <title lang="it-IT">Blokbay</title>
+        <title>Connect with Blokbay</title>
+        <title lang="de-DE">Connect with Blokbay</title>
+        <title lang="it-IT">Collega con Blokbay</title>
+
+        <component name="blokbay-connect-panel">
+            <name>connectPanel</name>
+        </component>
+    </card>
+    <card>
+        <title>Advanced settings: API keys (for developers)</title>
+        <title lang="de-DE">Erweiterte Einstellungen: API-Schlüssel (für Entwickler)</title>
+        <title lang="it-IT">Impostazioni avanzate: chiavi API (per sviluppatori)</title>
 
         <input-field type="password">
             <name>secretKey</name>

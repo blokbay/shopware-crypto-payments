@@ -1,7 +1,7 @@
 {
     "name": "blokbay/shopware-payment",
     "description": "Accept USDT, USDC, ETH, BTC and SOL on the secure Blokbay payment page. Funds go straight to your own wallet: no custody, 1% of the paid price, no fixed costs.",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "type": "shopware-platform-plugin",
     "keywords": ["shopware", "shopware6", "shopware-plugin", "payment", "payment gateway", "crypto payments", "cryptocurrency", "bitcoin", "ethereum", "solana", "USDT", "USDC", "tether", "stablecoin", "non-custodial"],
     "license": "MIT",

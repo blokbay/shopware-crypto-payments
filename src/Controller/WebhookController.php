@@ -3,6 +3,7 @@
 namespace Blokbay\Payment\Controller;
 
 use Blokbay\Payment\Service\BlokbayApi;
+use Blokbay\Payment\Service\ConnectService;
 use Blokbay\Payment\Service\PaymentUpdater;
 use Shopware\Core\Framework\Context;
 use Shopware\Core\Framework\DataAbstractionLayer\EntityRepository;
@@ -25,6 +26,7 @@ class WebhookController
     public function __construct(
         private readonly PaymentUpdater $updater,
         private readonly EntityRepository $salesChannelRepository,
+        private readonly ConnectService $connect,
     ) {
     }
 
@@ -56,6 +58,7 @@ class WebhookController
         if ($pk !== '' && ($ev['account'] ?? null) !== $pk) {
             return $this->reply(400, 'other account');
         }
+        $this->connect->webhookSeen();
         if ($ev['type'] === 'ping') {
             return $this->reply(200, 'pong');
         }

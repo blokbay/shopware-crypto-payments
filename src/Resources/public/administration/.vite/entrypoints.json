@@ -1,0 +1,23 @@
+{
+    "base": "/bundles/blokbaypayment/administration/",
+    "entryPoints": {
+        "blokbay-payment": {
+            "css": [],
+            "dynamic": [],
+            "js": [
+                "/bundles/blokbaypayment/administration/assets/blokbay-payment-CWrdPku7.js"
+            ],
+            "legacy": false,
+            "preload": []
+        }
+    },
+    "legacy": false,
+    "metadatas": {},
+    "version": [
+        "7.1.0",
+        7,
+        1,
+        0
+    ],
+    "viteServer": null
+}
