@@ -1,5 +1,7 @@
 # Blokbay crypto payments for Shopware 6
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 Accept USDT, USDC, ETH, BTC and SOL in your Shopware 6.7 shop. The customer pays on the Blokbay payment page and the funds go straight
 to your own wallet: no custody, no frozen funds, no waiting for a payout. 1% of the paid price is withheld automatically, no fixed costs.
 You remain responsible for your shop and for your obligations towards your customers.
