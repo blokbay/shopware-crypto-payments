@@ -1,6 +1,6 @@
 {
     "name": "blokbay/shopware-payment",
-    "description": "Decentralized crypto payment gateway for Shopware 6: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
+    "description": "Decentralized Crypto Payment Gateway. Decentralized crypto payment gateway for Shopware 6: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
     "version": "1.3.0",
     "type": "shopware-platform-plugin",
     "keywords": ["shopware", "shopware6", "shopware-plugin", "payment", "payment gateway", "crypto payments", "cryptocurrency", "bitcoin", "ethereum", "solana", "USDT", "USDC", "tether", "stablecoin", "non-custodial", "decentralized crypto payment gateway"],
