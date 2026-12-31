@@ -1,3 +1,6 @@
+# 1.4.0
+- Optionaler Chat-Button (Blokbay Chat), standardmäßig aus. Zahlungen sind unverändert.
+
 # 1.3.0
 - "Connect with Blokbay" mit einem Klick in der Plugin-Konfiguration (anmelden, Wallet bestätigen, Schlüssel und Webhook werden eingerichtet), Start nur mit Wallet und E-Mail, Statusanzeige (Schlüssel, Wallet, Zahlungsbenachrichtigungen, letzte Zahlung), an der Kasse nur die Coins, die das Konto empfangen kann, Hilfe für alle ohne Wallet. Gespeicherte Schlüssel funktionieren weiter.
 

@@ -17,6 +17,9 @@ Coins and networks on the payment page: USDT and USDC on Ethereum, BNB Smart Cha
 
 Order currencies: USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD, AED (the customer pays in crypto at the current exchange rate). The plugin adds the availability rule "Blokbay: currencies accepted by Blokbay", so the method is hidden for other currencies, and shows a notice in the administration if the default currency is not accepted. Bitcoin is available from the equivalent of 100 USD; the other coins from the equivalent of 1 USD.
 
+## Optional chat button (since 1.4.0)
+Off by default. In the extension's configuration, card **Blokbay Chat**, write your @nickname and turn the button on: your store shows a plain link that opens an end-to-end encrypted chat with you on [Blokbay Chat](https://chat.blokbay.com/). You and your customers sign in with a crypto wallet such as MetaMask: no password, no email, no phone number. No script and no request from your site; never on the cart and checkout pages.
+
 ## How it works
 - At checkout the plugin creates a Blokbay payment (with an Idempotency-Key) and sends the customer to the payment page.
 - If the payment cannot be created, Shopware marks the transaction as failed and the customer lands on the order page to pay again.

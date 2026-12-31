@@ -56,4 +56,11 @@
             <helpText lang="it-IT">Lascia https://blokbay.com.</helpText>
         </input-field>
     </card>
+    <card>
+        <title>Blokbay Chat</title>
+
+        <component name="blokbay-chat-panel">
+            <name>chatPanel</name>
+        </component>
+    </card>
 </config>

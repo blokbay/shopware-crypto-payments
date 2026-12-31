@@ -97,3 +97,48 @@ Component.register('blokbay-connect-panel', {
         },
     },
 });
+
+/* Optional chat button (Blokbay Chat): the settings come translated from the server and are saved with their own button, apart from
+ * the payment settings of the page. */
+Component.register('blokbay-chat-panel', {
+    template: `
+<div class="blokbay-chat-panel">
+    <div v-html="html" @submit="onSubmit"></div>
+</div>`,
+
+    data() {
+        return { html: '' };
+    },
+
+    created() {
+        const q = new URLSearchParams({ lang: this.lang(), save: this.$t('global.default.save') });
+        blokbayHttp().get(`_action/blokbay/chat?${q.toString()}`).then((data) => this.show(data));
+    },
+
+    methods: {
+        lang() {
+            return String(blokbaySession().currentLocale || 'en-GB');
+        },
+
+        show(data) {
+            this.html = data && typeof data.html === 'string' ? data.html : '';
+        },
+
+        onSubmit(event) {
+            event.preventDefault();
+            const chat = {};
+            new FormData(event.target).forEach((value, name) => {
+                const m = /^blokbay_chat\[(\w+)\]$/.exec(name);
+                if (m) {
+                    chat[m[1]] = String(value);
+                }
+            });
+            blokbayHttp().post('_action/blokbay/chat', {
+                chat,
+                lang: this.lang(),
+                save: this.$t('global.default.save'),
+                done: this.$t('sw-extension-store.component.sw-extension-config.messageSaveSuccess'),
+            }).then((data) => this.show(data));
+        },
+    },
+});

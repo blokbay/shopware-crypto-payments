@@ -18,6 +18,7 @@ use Shopware\Core\Framework\Plugin\Context\InstallContext;
 use Shopware\Core\Framework\Plugin\Context\UninstallContext;
 use Shopware\Core\Framework\Plugin\Util\PluginIdProvider;
 use Shopware\Core\System\Language\LanguageCollection;
+use Shopware\Core\System\SystemConfig\SystemConfigService;
 
 class BlokbayPayment extends Plugin
 {
@@ -80,6 +81,12 @@ class BlokbayPayment extends Plugin
     {
         // The payment method stays (existing orders refer to it), switched off.
         $this->setActive(false, $uninstallContext->getContext());
+        if (!$uninstallContext->keepUserData()) {
+            $config = $this->container?->get(SystemConfigService::class);
+            if ($config instanceof SystemConfigService) {
+                $config->delete('BlokbayPayment.chat.settings');
+            }
+        }
     }
 
     private function setActive(bool $active, Context $context): void

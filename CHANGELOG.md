@@ -1,3 +1,6 @@
+# 1.4.0
+- Optional chat button (Blokbay Chat), off by default. Payments are unchanged.
+
 # 1.3.0
 - "Connect with Blokbay" in one click in the plugin configuration (sign in, confirm the wallet, keys and webhook set up for you), wallet-only start with an email, status panel (keys, wallet, payment notifications, last payment), only the coins the account can receive at checkout, help for who has no wallet. Saved keys keep working.
 
